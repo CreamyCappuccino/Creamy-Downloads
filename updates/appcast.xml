@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss version="2.0"><channel><title>Creamy Browser Updates</title><link>https://creamybrowser.com/</link><description>Updates are paused while we verify profile migration.</description></channel></rss><!-- sparkle-signatures:
-edSignature: GMEbPvOGHa99Bs37uvEV1b8Y+VuBWBt+cA2yW49Y5C4BdNUucKM9JZVwamIERrFbnZrSVJJRPjelQXu/mMlKAg==
-length: 491
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.16.19</title><pubDate>Fri, 04 Dec 2026 22:49:20 +0800</pubDate><description sparkle:format="plain-text">Compatibility build for current CEF 156 profiles. Keep CEF 158 installations on their existing build.</description><sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.16.19-preview.2/Creamy-Browser.dmg" length="198072952" type="application/x-apple-diskimage" sparkle:version="1.6.1999" sparkle:shortVersionString="0.16.19" sparkle:edSignature="0Y7ASLRJfi4lxQkEz1WF15LprnrErRqRwz0xd+Ue6EY6yldSZFHAWbA2NTVRfulKts0zg3oV+7f+UwaF1NpmBg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: XCBZ/AnywZ6kr4LyT/yQCIAlilQNsVdFVtqJ02fOMbOfv/MOyWjwzhWGkP1I7b2ZdHye9seifPXcGbvFMEXmAg==
+length: 1196
 -->
