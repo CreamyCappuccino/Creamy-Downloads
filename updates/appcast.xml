@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.16.20</title><pubDate>Fri, 04 Dec 2026 19:05:30 +0800</pubDate><description sparkle:format="plain-text">Updated Chromium to 158.0.8127.108 and improved sidebar split-view groups.</description><sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.16.20-preview.1/Creamy-Browser.dmg" length="204872643" type="application/x-apple-diskimage" sparkle:version="1.6.2012" sparkle:shortVersionString="0.16.20" sparkle:edSignature="jOoVoGVis/pY8ZraoII+DhfejbiD/y6IudRdYYf6LuwMoVGwEqVtW5CGLRjU3Q4rHdtdfembbz1LClKcyJhbBQ=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: XI5ZhfRBBKBiuZtoRqFcrKVmI1Ub/AS45Yzk43S6Ky+K+NyRfPXp+KQPlq7o43Qant4X31Cxka+bMSv/um9MCw==
+length: 1169
+-->
