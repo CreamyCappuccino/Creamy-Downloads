@@ -1,15 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.17.10</title><pubDate>Tue, 08 Dec 2026 00:07:10 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.17.10
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.17.11</title><pubDate>Tue, 08 Dec 2026 01:20:55 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.17.11
 
-- The address bar shows page loading progress. Site controls make zoom and the active browser engine easier to read.
-- Switching Spaces and using horizontal tabs feels smoother. Popovers no longer preselect an action when opened.
-- Sync uses iCloud. The review shows Mac and iCloud counts and known dates, and lets you decide how to resolve supported conflicts.
-- Cloud Management can remove an iCloud Profile while keeping its local items. Independent saved-link edits can continue while another link awaits review.
-- Ad blocking keeps Reddit pages visible. The menu bar can show and change the destination for configured Remote MCP connections.
-- Vertical Favorites keep the Add button in the empty shelf and give saved Favorites more room.
-- AI operations resolve their target window and Space. Configured Sync Now stays available for Profiles with excluded Spaces.
-</description><sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.17.10-preview.1/Creamy-Browser.dmg" length="204988359" type="application/x-apple-diskimage" sparkle:version="1.7.1006" sparkle:shortVersionString="0.17.10" sparkle:edSignature="BwI+GWShNMjyKYLfSV9xFbfhqZwLcsRulF61cAsUadRAe0SlP/O9TZ2z7kHCUusyyz9c1DCbTh/da2g6Zx9nAQ=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: HdpZWSrvYZTxpHEf3scaMKJmMhBUfBfnzULKCw86uv5yETLaVrfV4GBdhWFk4DUbcDbVFJvJLsMzxXDsSADZDw==
-length: 1988
+Updates Chromium startup to reuse the macOS Keychain read for Safe Storage.
+</description><sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.17.11-preview.1/Creamy-Browser.dmg" length="204982023" type="application/x-apple-diskimage" sparkle:version="1.7.1101" sparkle:shortVersionString="0.17.11" sparkle:edSignature="CSLBfggak9qSqOr1bAa1PRGeehYb2AVmX2OKFK3CtUzZN5V8mLyD3Vik4V8bbony/u/as2ondN+gaBsIzfp0DA=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: 9hMdkzep353K6M7KEBZNW/MCSUc+ujOpswVSN61INDA1TzZs23RM6dvKmM1MaTxG9LxcyxSz6BvqdxZz0VDqBQ==
+length: 1195
 -->
