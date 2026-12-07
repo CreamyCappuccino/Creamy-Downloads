@@ -1,10 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.17.0</title><pubDate>Mon, 07 Dec 2026 03:51:47 +0800</pubDate><description sparkle:format="plain-text">The horizontal tab bar now lets you choose which toolbar buttons to show and how folder widths behave. It is easier to return from the Library in horizontal mode.
-Creamy Control installs its Codex skill and Start Guide directly, with a short introductory question you can paste into your AI chat.
-The first-run tutorial can remember your choice to skip future automatic tours. Change that choice in Settings &gt; General &gt; Tutorial.
-Creamy Control can read the layout and visible panels of its assigned window.
-</description><sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.17.0-preview.1/Creamy-Browser.dmg" length="206372843" type="application/x-apple-diskimage" sparkle:version="1.7.13" sparkle:shortVersionString="0.17.0" sparkle:edSignature="VvTHt8BcPZAzTngD/QlfYzjpKLAlRduLOFY8sZBRkDmTlbJOfw2O0PASOkF1sbj23o+B2GCKpFzihQ6DQQPkCQ=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: f9D37GJEwaPCBZBBoOmemL87XwCSX+I2sco22nehW8pttxK2DvzZTnJKUFR9XEeOO6crOAUzLWgL1azi1rm+CA==
-length: 1604
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.17.10</title><pubDate>Tue, 08 Dec 2026 00:07:10 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.17.10
+
+- The address bar shows page loading progress. Site controls make zoom and the active browser engine easier to read.
+- Switching Spaces and using horizontal tabs feels smoother. Popovers no longer preselect an action when opened.
+- Sync uses iCloud. The review shows Mac and iCloud counts and known dates, and lets you decide how to resolve supported conflicts.
+- Cloud Management can remove an iCloud Profile while keeping its local items. Independent saved-link edits can continue while another link awaits review.
+- Ad blocking keeps Reddit pages visible. The menu bar can show and change the destination for configured Remote MCP connections.
+- Vertical Favorites keep the Add button in the empty shelf and give saved Favorites more room.
+- AI operations resolve their target window and Space. Configured Sync Now stays available for Profiles with excluded Spaces.
+</description><sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.17.10-preview.1/Creamy-Browser.dmg" length="204988359" type="application/x-apple-diskimage" sparkle:version="1.7.1006" sparkle:shortVersionString="0.17.10" sparkle:edSignature="BwI+GWShNMjyKYLfSV9xFbfhqZwLcsRulF61cAsUadRAe0SlP/O9TZ2z7kHCUusyyz9c1DCbTh/da2g6Zx9nAQ=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: HdpZWSrvYZTxpHEf3scaMKJmMhBUfBfnzULKCw86uv5yETLaVrfV4GBdhWFk4DUbcDbVFJvJLsMzxXDsSADZDw==
+length: 1988
 -->
