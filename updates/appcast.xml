@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.18.0</title><pubDate>Tue, 08 Dec 2026 23:02:25 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.18.0
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.18.1</title><pubDate>Wed, 09 Dec 2026 02:35:27 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.18.1
 
-Synchronizes Space order for participating profiles and adds Work Window navigation, scoped tab management, and direct PNG attachments from the Screenshots library to Creamy MCP.
-</description><sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.18.0-preview.1/Creamy-Browser.dmg" length="205128610" type="application/x-apple-diskimage" sparkle:version="1.8.2" sparkle:shortVersionString="0.18.0" sparkle:edSignature="jMG6Ugtew8j9hm7MHDoZ0GIBG3pJOTWk8jEW5xA40k+E4ZTGWC/jhwr0gFnScJjNJo5/HgXsk85sRvivE0ffAA=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: Mzrmbt+Bj8g0mCWaY+X4Xh/Vh7A++zNfQGsjfMX3SFWMbezRds+VdLLInpzHFikbI4S4TunbEkwQlH0bT3GcAA==
-length: 1291
+Adds focused link and text results for page snapshots, and an optional status-only result for page waits. Includes updated Creamy Control usage examples.
+</description><sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.18.1-preview.1/Creamy-Browser.dmg" length="205155467" type="application/x-apple-diskimage" sparkle:version="1.8.101" sparkle:shortVersionString="0.18.1" sparkle:edSignature="YtuSjN8wynNLP84qefia+b8zR4tN/wxpM1LJ8fbXlXH8j3keABo/6fKYicTPAHNbePo9v9gDu5kInVEoUg1SAw=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: keVmjcCbu7WQsGywtuvcJyWO1EPO19MKbJew+z9gnDcoc7M+FJiclLbY7xYMHFWe0xRRVmZ/gMiI/6drjVXzDA==
+length: 1268
 -->
