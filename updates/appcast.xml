@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.18.3</title><pubDate>Wed, 09 Dec 2026 16:00:47 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.18.3
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.18.4</title><pubDate>Wed, 09 Dec 2026 20:11:02 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.18.4
 
-Fixes tab order synchronization while preserving loaded pages. Fixes a WebKit crash when switching the offline guide language, and improves guide navigation and tab context menus.
-</description><sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.18.3-preview.1/Creamy-Browser.dmg" length="205168276" type="application/x-apple-diskimage" sparkle:version="1.8.303" sparkle:shortVersionString="0.18.3" sparkle:edSignature="hGiKwl6FcMRTmE45cMxAwJ4jw9UFrOIfYKUsuXf6bHmlPE7+ql0SQetxuXD5/8d6cfyg10d5253wRnKjpvPDDA=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: mKcUGEZPf3gJZM5kDRG/0womxPnYFBjZOkEVNHlCuvRIInby1cy3/dDfMGBqVh0fqF3JfAp1PNUO5VTewIi+Dw==
-length: 1294
+Adds support for macOS 15 on Apple silicon. Adds the Notes shortcut to Home, along with controls for locking tab direction and opening links in the preferred tab layout. Fixes Markdown file selection on macOS 15.
+</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.18.4-preview.1/Creamy-Browser.dmg" length="205102344" type="application/x-apple-diskimage" sparkle:version="1.8.403" sparkle:shortVersionString="0.18.4" sparkle:edSignature="9T/MZz6nVYUQ8juXV9RKR1vn5j96LaUJCaHDPAI6RTXHpXptuwRucrS+sKfO5Fam5YXelA64dFVD/fstkDCjBg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: t1SPwhYT+nbp3uO0H235vgjdeg4Mb7uT/4qSqEdWlfX7fzy6G4yQYghU9Nf3wgO/QGcPz9epZwRYDmIhFKUuBQ==
+length: 1327
 -->
