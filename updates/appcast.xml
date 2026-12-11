@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.18.10</title><pubDate>Fri, 11 Dec 2026 02:52:04 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.18.10
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.21.0</title><pubDate>Sat, 12 Dec 2026 05:41:24 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.21.0
 
-Improves Space sync, including order, backgrounds, and icons. Horizontal tabs now slide between Spaces. The command bar shows the selected search provider, and Settings reopens to the last section.
-</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.18.10-preview.1/Creamy-Browser.dmg" length="205566552" type="application/x-apple-diskimage" sparkle:version="1.8.1001" sparkle:shortVersionString="0.18.10" sparkle:edSignature="EZyfOHcdi1CljSZrlYKrxeaoRNoHx2C4Q2IzwL6Ir2BI1HATkYhPq4e8e0UUQfaxnbnEccaULBwQur2/D89yAw=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: vyuaKqYwEqAc6gRBXDBUlh+r57TbtsMowhxIcOik8Iyn2DVQR95Wo7M3KTrknOFdD7DXVg6D1UdqrlqbQ/wMAw==
-length: 1317
+- Join an iCloud Profile or import an independent copy. Locally arrange Spaces until you choose to sync a new order.
+- Unloading a selected page returns to a loaded tab. Tab renaming starts from the displayed name in both tab layouts.
+- This release includes security updates for local extension installation, PDF export, AI Chat attachments, browser sync, and remote MCP.
+</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.21.0-preview.1/Creamy-Browser.dmg" length="205981776" type="application/x-apple-diskimage" sparkle:version="2.1.1" sparkle:shortVersionString="0.21.0" sparkle:edSignature="yImSM6FCS158lz5EnycbXO+B3JwdLSxdauv3P0osTLE+hwvnI7pbk7Wvo/sSKeesQygvD0Ikgu8UM4S6Sf/hCg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: zTiD7+saNGQhJ4BGX5i30qMDwVR03VIuvEp2ooj2atX1+HRXAn2PTDCPAzTzaD6mAhZW/gF14wIIn+J4i+l8Cg==
+length: 1485
 -->
