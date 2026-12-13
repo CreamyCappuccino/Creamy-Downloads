@@ -1,11 +1,16 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.21.0</title><pubDate>Sat, 12 Dec 2026 05:41:24 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.21.0
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.22.0</title><pubDate>Mon, 14 Dec 2026 04:01:57 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.22.0
 
-- Join an iCloud Profile or import an independent copy. Locally arrange Spaces until you choose to sync a new order.
-- Unloading a selected page returns to a loaded tab. Tab renaming starts from the displayed name in both tab layouts.
-- This release includes security updates for local extension installation, PDF export, AI Chat attachments, browser sync, and remote MCP.
-</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.21.0-preview.1/Creamy-Browser.dmg" length="205981776" type="application/x-apple-diskimage" sparkle:version="2.1.1" sparkle:shortVersionString="0.21.0" sparkle:edSignature="yImSM6FCS158lz5EnycbXO+B3JwdLSxdauv3P0osTLE+hwvnI7pbk7Wvo/sSKeesQygvD0Ikgu8UM4S6Sf/hCg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: zTiD7+saNGQhJ4BGX5i30qMDwVR03VIuvEp2ooj2atX1+HRXAn2PTDCPAzTzaD6mAhZW/gF14wIIn+J4i+l8Cg==
-length: 1485
+- Open Creamy Pulse with Command-Shift-P to see memory use and unload tabs. Adjust automatic tab sleep in Settings &gt; Performance.
+- Use Site Styles to preview colors, fonts and custom CSS on Chromium and WebKit pages.
+- Drag horizontal tabs into Split view more easily. You can also move a window by dragging the top margin in the vertical tab layout.
+- Saved highlights have a new opt-in sync setting for participating Profiles and Spaces.
+- Use Creamy Ink to draw on passages and add notes to highlights. Ink stays on this Mac and does not sync. Authorized AI clients with access to the Space can read notes and reply.
+- Chromium uses Apple media frameworks for H.264 and AAC and improves video call recovery after a GPU process restart. Creamy now cleans up interrupted Widevine downloads on restart.
+- For video calls, sending to peers that accept only H.264 packetization mode 0 is unsupported. VP8 can be used when offered.
+- Find open-source notices in About. Creamy Browser uses FFmpeg under the GNU LGPL v2.1. The public preview includes Creamy-MPL-Source.zip with the corresponding sources and rebuild instructions.
+</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.22.0-preview.1/Creamy-Browser.dmg" length="206725260" type="application/x-apple-diskimage" sparkle:version="2.2.1" sparkle:shortVersionString="0.22.0" sparkle:edSignature="1rvT6V5gkNPZ3vdh1UDL+EP2b6nq876NvrY/HWbxVbFPA8NXurkcaZhibnfh5yOsucH/5mqrLLAzSbloIfxOAw=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: pYYGXSGazKqvW2JOwDfEI5/ypNCM2uj3oIR7XYiDj9FvtDwhhnBBNopky2QvwRlWMVrK0zhx4t9keuTp7UOYAQ==
+length: 2241
 -->
