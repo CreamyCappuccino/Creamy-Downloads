@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.23.1</title><pubDate>Tue, 15 Dec 2026 01:58:00 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.23.1 Preview
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.24.0</title><pubDate>Tue, 15 Dec 2026 03:54:12 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.24.0
 
-- Fixed a crash that could occur when opening an external link from Peek.
-- Improved the transition into the floating video window and back to the original tab.
-- Grouped Pulse by Profile and added quicker access to Performance settings.
-- Adjusted the automatic tab sleep slider and window dragging from blank page headers with vertical tabs.
+- Rearrange Spaces by dragging their icons in the Space bar, including in Combined view.
+- A paw print shows where the AI is pointing. After a click or scroll, compatible AI connections can check what actually changed on the page.
+- Pause AI control across Creamy windows to handle a private step yourself. Resume when you are ready.
+- Show an AI how to do a task. Press both Command keys together, record a walkthrough, review the steps and choose who receives them. A share expires after five minutes and can be claimed once.
+- If you enable research notes, you can choose to save a reviewed walkthrough on receipt. When you reuse it, Creamy can check the starting point against the current page. It does not replay the steps automatically.
 
-For video calls, sending to peers that accept only H.264 packetization mode 0 is unsupported. VP8 can be used when offered.
-Creamy Browser uses FFmpeg under the GNU LGPL v2.1. The accompanying Creamy-MPL-Source.zip contains the corresponding sources, notices and rebuild instructions.
-</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.23.1-preview.1/Creamy-Browser.dmg" length="207265895" type="application/x-apple-diskimage" sparkle:version="2.3.101" sparkle:shortVersionString="0.23.1" sparkle:edSignature="EQv7kg00QYTZx5gKPna9yQ9qREtg35IjNUfzkiFsoSXkCE8pm/BC1EXpAu7hIOvG7p4F2EgFkJB0CNR4gY0mCw=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: utx0xxKXgJU5IrbxTawCrPVrV/y6bruWfbxDv+5Hdgv7wH84fDex5WYFltWQ6LooMe0dCpGEnQ52jIHARAyaAQ==
-length: 1752
+Some AI connections need a separate update. For video calls, sending to peers that accept only H.264 packetization mode 0 is unsupported. VP8 can be used when offered.
+Creamy Browser uses FFmpeg under the GNU LGPL v2.1. The public preview includes Creamy-MPL-Source.zip with the corresponding sources and rebuild instructions.
+</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.24.0-preview.1/Creamy-Browser.dmg" length="207417436" type="application/x-apple-diskimage" sparkle:version="2.4.1" sparkle:shortVersionString="0.24.0" sparkle:edSignature="EOEWz+g/2VnqAhCVPLST6LNNgoxpvlgwetax+Sp3FIMbqyfNNSf/HZf9TklpOOecPQaio28mPurnV7JNb0vCDw=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: s11oFFXLjsTF9DfdLDSnkZdM5BI1rrjeaCpAIeVP1MKcfLVPoDvW8bisUFK5vQJWp0Yd0D6y2k4wWg3iHS6qDw==
+length: 2183
 -->
