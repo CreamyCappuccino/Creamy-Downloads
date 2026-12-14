@@ -1,17 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.23.0</title><pubDate>Mon, 14 Dec 2026 18:07:34 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.23.0
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.23.1</title><pubDate>Tue, 15 Dec 2026 01:58:00 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.23.1 Preview
 
-- Arrange Spaces from different Profiles side by side in Combined view.
-- Choose which sites may move a playing video into a floating window. Other videos on the page no longer take over the window.
-- Open local documents in isolated tabs. They are excluded from browser AI access. Scripts are off by default for local HTML.
-- Move or fold Ink notes and leave paw prints on saved passages.
-- With a compatible AI connection, revisit passages, compare pages and follow a guided tour at your own pace. Some connections require a separate update.
-- Pick up earlier comparisons using research notes in Creamy. This setting is separate from your AI service’s memory and is off by default. When enabled, authorized AI clients can save and read notes without asking each time. Notes are encrypted on this Mac. Creamy does not automatically record your browsing history or entire conversations as notes. Private browsing is excluded. Sharing with other authorized clients in the same Profile and Space is optional. Turning the feature off disables sharing and keeps saved notes. You can clear them for a Space.
+- Fixed a crash that could occur when opening an external link from Peek.
+- Improved the transition into the floating video window and back to the original tab.
+- Grouped Pulse by Profile and added quicker access to Performance settings.
+- Adjusted the automatic tab sleep slider and window dragging from blank page headers with vertical tabs.
 
 For video calls, sending to peers that accept only H.264 packetization mode 0 is unsupported. VP8 can be used when offered.
-Creamy Browser uses FFmpeg under the GNU LGPL v2.1. The public preview includes Creamy-MPL-Source.zip with the corresponding sources and rebuild instructions.
-</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.23.0-preview.1/Creamy-Browser.dmg" length="207225912" type="application/x-apple-diskimage" sparkle:version="2.3.1" sparkle:shortVersionString="0.23.0" sparkle:edSignature="VdR/9T22thxGtzalCcqqEcj0V2qx9zSiiVW/GZgRdnof7T+2XrjJVeLvxM1bHK18FHZpD1+voTVlK1zkRJzDBQ=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: byQkWLiAAMF6bOsmqbXNCIU8eD9wLRs3G56Cg4+9EhYRsYD2bF5R5ZCn9ndgd43QzA2Jojtti9WfZyadv2wWDw==
-length: 2501
+Creamy Browser uses FFmpeg under the GNU LGPL v2.1. The accompanying Creamy-MPL-Source.zip contains the corresponding sources, notices and rebuild instructions.
+</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.23.1-preview.1/Creamy-Browser.dmg" length="207265895" type="application/x-apple-diskimage" sparkle:version="2.3.101" sparkle:shortVersionString="0.23.1" sparkle:edSignature="EQv7kg00QYTZx5gKPna9yQ9qREtg35IjNUfzkiFsoSXkCE8pm/BC1EXpAu7hIOvG7p4F2EgFkJB0CNR4gY0mCw=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: utx0xxKXgJU5IrbxTawCrPVrV/y6bruWfbxDv+5Hdgv7wH84fDex5WYFltWQ6LooMe0dCpGEnQ52jIHARAyaAQ==
+length: 1752
 -->
