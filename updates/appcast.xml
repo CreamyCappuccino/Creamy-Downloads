@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.24.0</title><pubDate>Tue, 15 Dec 2026 03:54:12 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.24.0
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.25.0</title><pubDate>Tue, 15 Dec 2026 22:56:35 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.25.0
 
-- Rearrange Spaces by dragging their icons in the Space bar, including in Combined view.
-- A paw print shows where the AI is pointing. After a click or scroll, compatible AI connections can check what actually changed on the page.
-- Pause AI control across Creamy windows to handle a private step yourself. Resume when you are ready.
-- Show an AI how to do a task. Press both Command keys together, record a walkthrough, review the steps and choose who receives them. A share expires after five minutes and can be claimed once.
-- If you enable research notes, you can choose to save a reviewed walkthrough on receipt. When you reuse it, Creamy can check the starting point against the current page. It does not replay the steps automatically.
+- Preview where imported bookmarks will go and see how many links each Space will gain. Add missing items to existing Spaces or choose one destination for a bookmark library.
+- Import open Spaces from a local Crest library. Bookmark HTML exports keep your custom labels and saved addresses, with an option to include profile Favorites.
+- Share a profile’s Chrome Web Store extension list with another Mac and review it before restoring extensions.
+- With vertical tabs, drag the window from the top of a page, including from many page headers.
+- AI research can explain missing results and preview a sleeping tab while leaving the original tab asleep. AI controls also handle more FAQ sections and report navigation results and PDF counts more clearly.
 
 Some AI connections need a separate update. For video calls, sending to peers that accept only H.264 packetization mode 0 is unsupported. VP8 can be used when offered.
 Creamy Browser uses FFmpeg under the GNU LGPL v2.1. The public preview includes Creamy-MPL-Source.zip with the corresponding sources and rebuild instructions.
-</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.24.0-preview.1/Creamy-Browser.dmg" length="207417436" type="application/x-apple-diskimage" sparkle:version="2.4.1" sparkle:shortVersionString="0.24.0" sparkle:edSignature="EOEWz+g/2VnqAhCVPLST6LNNgoxpvlgwetax+Sp3FIMbqyfNNSf/HZf9TklpOOecPQaio28mPurnV7JNb0vCDw=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: s11oFFXLjsTF9DfdLDSnkZdM5BI1rrjeaCpAIeVP1MKcfLVPoDvW8bisUFK5vQJWp0Yd0D6y2k4wWg3iHS6qDw==
-length: 2183
+</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.25.0-preview.1/Creamy-Browser.dmg" length="207685676" type="application/x-apple-diskimage" sparkle:version="2.5.1" sparkle:shortVersionString="0.25.0" sparkle:edSignature="H7NetS/TH1o2AGE5IFcL9tzCdTccWrwo1zxa0lD6z8k6QdY3xpl5JCd7n7vtuUk8XcflQPKZADQUrYV4A8ZwBw=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: +cnFwNvrm19lNqT71xVb2g+hDGAgazIrLOt/erf22tQqxv5GTxgZRx7Ve5zA+zOgvPmpzYs1wHs3UqcE3d0VAg==
+length: 2195
 -->
