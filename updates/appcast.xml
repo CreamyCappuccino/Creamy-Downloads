@@ -1,16 +1,13 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.26.1</title><pubDate>Fri, 18 Dec 2026 14:06:45 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.26.1
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.26.2</title><pubDate>Fri, 18 Dec 2026 16:44:58 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.26.2
 
-- Add an iCloud profile with sync paused and start syncing later.
-- Edit a saved password in place, check it or fill it into the current page. Choosing Not Now skips the current sign-in prompt.
-- Profiles, Sync and Cloud Management now appear together before Passwords in Settings.
-- Creamy Sip keeps its navigation icons clear of the address field. Drag the window by the address field when it is idle. Closing Sip no longer shrinks the window first.
-- The English, Japanese and Traditional Chinese start guides explain how to swipe between pages and switch Spaces from the sidebar.
+- Corrected the app’s signing permissions for website camera and microphone access. Your macOS and website permission choices still apply.
+- Saved password editing now uses Roman keyboard input.
 
 For video calls, sending to peers that accept only H.264 packetization mode 0 is unsupported. VP8 can be used when offered.
 Creamy Browser uses FFmpeg under the GNU LGPL v2.1. The public preview includes Creamy-MPL-Source.zip with the corresponding sources and rebuild instructions.
-</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.26.1-preview.1/Creamy-Browser.dmg" length="207863068" type="application/x-apple-diskimage" sparkle:version="2.6.101" sparkle:shortVersionString="0.26.1" sparkle:edSignature="4u4x1C/6sIbBL2IR5zjbjrt5KsJTd1IOX2rShV6kF57wyIe0topcf3ytT8A3HfpzJGFmpkpw8pGjj00+M86ZCQ=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: +TCzysc7nj3Qnl+bepNp9lU/J9YHgTrF1C6aeQsUZ3BtF26c1T7+DOXc9kO7Q26Dc1uX0EfUhoruThTZ6FELAQ==
-length: 1982
+</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.26.2-preview.1/Creamy-Browser.dmg" length="207862684" type="application/x-apple-diskimage" sparkle:version="2.6.201" sparkle:shortVersionString="0.26.2" sparkle:edSignature="iDOHXjoxskTypT92JaH/sBSQz25YdWcC6wwY6GKpBuu2gnxQIFUhmPd+/Qm40Nz3jGtWE05wEe+/nMhOTrf8Cg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: +OPEmGWmXV4XnqIkpYateH8dmxAWmMLNq+979S0mvDZ6aZNdmiQWM0AS9Xd/HjqtWrpjmHFZ/+VKFUuyc9iFBg==
+length: 1595
 -->
