@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.26.3</title><pubDate>Fri, 18 Dec 2026 20:28:26 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.26.3
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.26.4</title><pubDate>Sun, 20 Dec 2026 00:19:35 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.26.4
 
-- AI tools can now wait for a tab to finish loading with just its tab ID and receive a short result. Waiting for specific content still returns a page snapshot by default.
-- Creamy Control can suggest title fields for groups of articles and links, helping AI tools extract headlines without reading the entire page.
-- Updated the getting-started instructions for page actions, clicks and JavaScript approval.
+- Creamy Control now returns concise text by default for MCP requests. Clients that parse structured replies can request result_format "structured" or "both".
+- Tool descriptions show examples with named arguments. The action field lists all available operations, including those without a quick example.
+- Updated the Control guide to explain how to find an operation and choose a response format.
 
 Some AI connections need a separate update. For video calls, sending to peers that accept only H.264 packetization mode 0 is unsupported. VP8 can be used when offered.
 Creamy Browser uses FFmpeg under the GNU LGPL v2.1. The public preview includes Creamy-MPL-Source.zip with the corresponding sources and rebuild instructions.
-</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.26.3-preview.1/Creamy-Browser.dmg" length="207864825" type="application/x-apple-diskimage" sparkle:version="2.6.301" sparkle:shortVersionString="0.26.3" sparkle:edSignature="Vk9M4OjJ2pQOvyN1xTM2ZFmc95lHplMyjEd6bdzMwRlYVk3eW1ozsNp/lVXeLT9S79y/4AcVhmvf/7wUUM9qAg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: v2DeKnl3NeDDhez8zoZfJRhzs6rtZ7t71dApwwGFM1arhB6xXac3CFIJqjtm8UQ7EFnuwz5JvRXogbNDmWxeCQ==
-length: 1851
+</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.26.4-preview.1/Creamy-Browser.dmg" length="207864967" type="application/x-apple-diskimage" sparkle:version="2.6.401" sparkle:shortVersionString="0.26.4" sparkle:edSignature="jwjZmHdCn42MqQupt663pS+SO5M4GSfIspeYLCL+7pKfosw0U7/gICTnOI0c3YcWmRnpMGxbb9otR8ym7a0QBA=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: BVx7tybplfKLfMNhYms2aDfKB2d2Ogg/1st3Gjgmobbh3l6I/h0axyAHFwSFrm/cwG4zORVd8T5bAxp7Xj8xAA==
+length: 1841
 -->
