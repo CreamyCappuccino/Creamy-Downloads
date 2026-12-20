@@ -1,14 +1,17 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.26.4</title><pubDate>Sun, 20 Dec 2026 00:19:35 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.26.4
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.27.0</title><pubDate>Mon, 21 Dec 2026 04:01:03 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.27.0
 
-- Creamy Control now returns concise text by default for MCP requests. Clients that parse structured replies can request result_format "structured" or "both".
-- Tool descriptions show examples with named arguments. The action field lists all available operations, including those without a quick example.
-- Updated the Control guide to explain how to find an operation and choose a response format.
+- Choose a dated local Creamy backup, compare Spaces and add the ones you need. A full profile recovery creates a separate copy with sync off. Passwords, sign-ins and extensions are not restored from these backups.
+- Review folder access before importing from another browser.
+- See which Spaces have been confirmed on your Mac. Settings-only changes no longer count as a completed profile sync. Compatible Macs use recorded edit times to resolve supported appearance conflicts.
+- Use Command-W or the minus button to unload a whole Split while keeping its layout.
+- Choose dark rendering per site in Chromium, including an option to follow the browser appearance. Pulse now uses standard Mac window controls.
+- Check Codex and Claude Code setup separately and request guidance from the connected version of Creamy Control. External connections may require a separate update.
 
-Some AI connections need a separate update. For video calls, sending to peers that accept only H.264 packetization mode 0 is unsupported. VP8 can be used when offered.
+For video calls, sending to peers that accept only H.264 packetization mode 0 is unsupported. VP8 can be used when offered.
 Creamy Browser uses FFmpeg under the GNU LGPL v2.1. The public preview includes Creamy-MPL-Source.zip with the corresponding sources and rebuild instructions.
-</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.26.4-preview.1/Creamy-Browser.dmg" length="207864967" type="application/x-apple-diskimage" sparkle:version="2.6.401" sparkle:shortVersionString="0.26.4" sparkle:edSignature="jwjZmHdCn42MqQupt663pS+SO5M4GSfIspeYLCL+7pKfosw0U7/gICTnOI0c3YcWmRnpMGxbb9otR8ym7a0QBA=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: BVx7tybplfKLfMNhYms2aDfKB2d2Ogg/1st3Gjgmobbh3l6I/h0axyAHFwSFrm/cwG4zORVd8T5bAxp7Xj8xAA==
-length: 1841
+</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.27.0-preview.1/Creamy-Browser.dmg" length="208169410" type="application/x-apple-diskimage" sparkle:version="2.7.1" sparkle:shortVersionString="0.27.0" sparkle:edSignature="MMRDd4+2lE0IrTSAcoAoXbpoybGFfJJb3Iv/YHvegJWrwT3fCJ804f9DwwPbn3AaO2cx/wq/f0OQyKwg2RXTBA=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: XqY2DktXz6GCzrJGt39y0WApHCM2rFibBLoNYLzK4F27PLB8bgGYVqlPS7/NjZXW2/VubefruFUChBUveXocCg==
+length: 2272
 -->
