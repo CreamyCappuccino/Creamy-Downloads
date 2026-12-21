@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.28.0</title><pubDate>Mon, 21 Dec 2026 20:43:31 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.28.0
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.29.0</title><pubDate>Tue, 22 Dec 2026 03:30:34 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.29.0
 
-- Creamy now switches to WebKit automatically when a site requests unsupported protected playback. Choose Ask or Off in Settings if you prefer. Playback depends on the service and content. Some pages may still appear blank. Creamy offers recovery options when a Chromium page stays blank.
-- Return to the previous loaded tab after unloading the last pane of a Split. Keep the selected Space bar view when switching profiles.
-- See confirmed Space availability on Mac and iPhone. Profile menu labels now follow your language.
-- Find task-specific instructions from the Creamy Control guide. External connections may require a separate update.
+- Drag a tab out to a new window or back into an existing one. Vertical tabs make room earlier and show where a tab will land in folders and Favorites. Pause over a tab to create a Split.
+- Highlight selected text or open your saved highlights from the toolbar. Choose which sidebar buttons to show from the More menu.
+- The Spaces panel starts moving as chat opens.
+- Command-Q now asks before quitting. You can turn the confirmation off and restore it in Settings.
+- Creamy Control reports permissions before actions and can retrieve a full saved passage by highlight ID in the current Space. External connections may require a separate update.
 
 For video calls, sending to peers that accept only H.264 packetization mode 0 is unsupported. VP8 can be used when offered.
 Creamy Browser uses FFmpeg under the GNU LGPL v2.1. The public preview includes Creamy-MPL-Source.zip with the corresponding sources and rebuild instructions.
-</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.28.0-preview.1/Creamy-Browser.dmg" length="208228475" type="application/x-apple-diskimage" sparkle:version="2.8.1" sparkle:shortVersionString="0.28.0" sparkle:edSignature="W4ohtU4QWGp3OJ3NwgCa5wP45GLRQ969rWvRsH43JohYUHlep7sQ5k+yiSwIllIn2bmigEVoh8lPXrOYwTQSDQ=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: PBqoA0RrmCjTdXvJC0ynyQj78ti+mk445FG81C6j5c5zK1NdU3PPBeShAVsO0i9sadf+wxuKFjka442eDx7VAA==
-length: 2038
+</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.29.0-preview.1/Creamy-Browser.dmg" length="208579908" type="application/x-apple-diskimage" sparkle:version="2.9.1" sparkle:shortVersionString="0.29.0" sparkle:edSignature="DJhsgVcXR+X9kp5BTUJrpN3l3+mNPrzepx5cG1XRbjCwW0VCIM3HULbVfW/yMOBbX6GL+TkJ5/hU3ORohpuoAg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: QFAbx0VyO/ubxo100Qd7oacXNnTJ8DTm30kXUJ0vbuBrI6iRQPDaRT/jBpx77WNyYCKZbdDePE5oxrqGVM9GCA==
+length: 2043
 -->
