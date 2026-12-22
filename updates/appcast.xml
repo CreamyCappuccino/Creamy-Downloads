@@ -1,16 +1,18 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.29.0</title><pubDate>Tue, 22 Dec 2026 03:30:34 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.29.0
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.29.1</title><pubDate>Wed, 23 Dec 2026 04:48:41 +0800</pubDate><description sparkle:format="plain-text">Creamy Browser 0.29.1
 
-- Drag a tab out to a new window or back into an existing one. Vertical tabs make room earlier and show where a tab will land in folders and Favorites. Pause over a tab to create a Split.
-- Highlight selected text or open your saved highlights from the toolbar. Choose which sidebar buttons to show from the More menu.
-- The Spaces panel starts moving as chat opens.
-- Command-Q now asks before quitting. You can turn the confirmation off and restore it in Settings.
-- Creamy Control reports permissions before actions and can retrieve a full saved passage by highlight ID in the current Space. External connections may require a separate update.
+- On a loaded Chromium page, Shift-Command-2 captures the visible page. Close the preview within five seconds to discard it. Otherwise the PNG saves to Downloads or your chosen folder. Private windows ask where to save each time.
+- Shift-Command-1 still asks where to save a full-page PNG. Long captures use smaller tiles. Very large images may be scaled down and size limits still apply.
+- Peek now has room for a shadow on all four sides in tall windows. The Peek badge on Favorites is larger in both tab layouts.
+- Click empty sidebar space to clear a multiple selection without waking sleeping tabs. Reload and Unload are together in the tab menu.
+- Drag a vertical tab over a closed folder to reveal it temporarily. Long folders scroll faster near their edges. The Space menu is easier to reach below New Tab.
+- Content blocking does less work during resizing. Page width and scroll position are better preserved after overlapping captures.
+- Starting with this preview, when you choose to download a future update, the public app checks the download destination with the official website. If that check fails, it uses the signed feed's original GitHub link.
 
 For video calls, sending to peers that accept only H.264 packetization mode 0 is unsupported. VP8 can be used when offered.
 Creamy Browser uses FFmpeg under the GNU LGPL v2.1. The public preview includes Creamy-MPL-Source.zip with the corresponding sources and rebuild instructions.
-</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.29.0-preview.1/Creamy-Browser.dmg" length="208579908" type="application/x-apple-diskimage" sparkle:version="2.9.1" sparkle:shortVersionString="0.29.0" sparkle:edSignature="DJhsgVcXR+X9kp5BTUJrpN3l3+mNPrzepx5cG1XRbjCwW0VCIM3HULbVfW/yMOBbX6GL+TkJ5/hU3ORohpuoAg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: QFAbx0VyO/ubxo100Qd7oacXNnTJ8DTm30kXUJ0vbuBrI6iRQPDaRT/jBpx77WNyYCKZbdDePE5oxrqGVM9GCA==
-length: 2043
+</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.29.1-preview.1/Creamy-Browser.dmg" length="208671904" type="application/x-apple-diskimage" sparkle:version="2.9.103" sparkle:shortVersionString="0.29.1" sparkle:edSignature="IpTqdG+fg+AWvXnfDj8Bb772cZr6S9TGQoIkDMmXhoZutem9rnIyBURMlSPDpN+kkkGecwJhoNLYgxhABN6XBA=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: SEFs5go2NhFS/JAlTlB8v7riDpXmSf0O4gzyK5YbOoTSR5jcyGbJ6HSGKoQSmRV6bN4dcpVB8Z7+6E8ma+odDg==
+length: 2562
 -->
