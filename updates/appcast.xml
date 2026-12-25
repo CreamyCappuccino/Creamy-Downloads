@@ -1,63 +1,42 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.30.0</title><pubDate>Fri, 25 Dec 2026 04:36:31 +0800</pubDate><description sparkle:format="plain-text" xml:lang="en">Creamy Browser 0.30.0
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.30.1</title><pubDate>Sat, 26 Dec 2026 04:51:42 +0800</pubDate><description sparkle:format="plain-text" xml:lang="en">Creamy Browser 0.30.1
 
-New
-• Save a named site style and reuse it on other sites in this Mac profile. Press and hold to compare with the original. Custom CSS and hiding rules stay separate.
-• When a video site competes for the tab bar shortcut (⌘S by default), choose which gets priority. Private windows remember the choice only for the session. Fullscreen video and other keys are excluded.
-• On first setup, Get Started or Skip opens Welcome once. Updates and restarts do not open it.
+Improvement | Devices in Cloud Management
+Even with sync on, a separate sharing switch could hide which Mac had a Space. We removed that confusing switch.
+While iCloud sync is on, Creamy automatically reports your Mac’s name, whether shared Spaces are present, and their sync status, even if you previously turned sharing off. Turning sync off stops reports. Earlier reports may remain visible. Your choices about which content to sync stay the same.
 
-Improvements
-• Choose from six site palettes. Adjust hue, brightness, saturation and contrast live. Click anywhere on a settings row to expand it.
-• Chat slides in with the page. Reopening a local Codex or Claude chat shows recent messages while history refreshes.
-• iCloud sync batches changes, checks less often when idle and waits before retrying after a rate limit. Changes can take time to appear.
-• When leaving Chromium page fullscreen with Esc, video stays visible as the window returns. Update notes now follow your Mac language preference.
-
-Fixes
-• Reduced flashes and size jumps entering and leaving Chromium page fullscreen. WebKit and windows already in fullscreen behave differently. Improved Space key playback in WebKit.
-• Fixed cases where restoring or moving temporary tabs or differing page titles could delay sync. Improved saved link ordering and resumption of interrupted history deletions.
-• Unavailable highlight sync settings no longer appear as Off. You can retry an unconfirmed save. This does not guarantee delivery across devices.
+New features | AI access to settings
+• Choose whether AI can read or change settings while your Mac is locked. This is off by default. Turning it on preserves the limits of your existing permissions.
+• AI can now list the settings you have authorized and check their values after a change.
+Your Mac and Creamy must be running. Cloud access also requires a compatible setup, separate permission, and a Work Window.
 
 Video calls cannot send to peers that accept only H.264 packetization mode 0. VP8 can be used when offered.
-Creamy Browser uses FFmpeg under LGPL v2.1. See Creamy-MPL-Source.zip for sources and rebuild instructions.</description><description sparkle:format="plain-text" xml:lang="ja">Creamy Browser 0.30.0
+Creamy Browser uses FFmpeg under LGPL v2.1. See Creamy-MPL-Source.zip for sources and rebuild instructions.</description><description sparkle:format="plain-text" xml:lang="ja">Creamy Browser 0.30.1
 
-新機能
-・サイトのスタイルに名前を付け、同じMacの同じプロファイルで別のサイトにも適用できます。長押しで元の設定と比較できます。手書きCSSと非表示ルールは含みません。
-・動画サイトとタブバー切替キー（既定は⌘S）が競合するときに、優先先を選べます。プライベートではセッション中のみ記憶します。全画面動画と他のキーは対象外です。
-・初回の案内で開始またはスキップを選ぶと、Welcomeが一度だけ開きます。更新や再起動では開きません。
+改善｜クラウド管理の端末表示
+同期をオンにしても、別の共有スイッチがオフだと、どのMacにスペースがあるか分かりませんでした。分かりにくかったこのスイッチを廃止しました。
+以前オフにしていた場合も、iCloud同期中はMac名、共有スペースの有無と同期状態を自動で報告します。同期をオフにすると報告は止まりますが、以前の情報は残ることがあります。同期する内容の選択は変わりません。
 
-改善
-・サイトの配色が6種類になり、色相・明るさ・彩度・コントラストを画面を見ながら調整できます。設定行の余白からも開閉できます。
-・チャットがページと一緒にスライドします。ローカルのCodexやClaudeの会話を開き直すと、履歴の更新中に直前の内容を表示します。
-・iCloud同期の変更をまとめて送り、変更がない間の通信を減らします。通信制限時は間隔を空けて再試行します。反映に時間がかかることがあります。
-・Chromiumのページ内全画面をEscで解除するとき、窓が戻るまで映像を維持します。更新内容はMacの優先言語に合わせて表示します。
-
-不具合の解消
-・Chromiumのページ内全画面への切り替えや解除で、一瞬元の画面が見えたりサイズが跳ねたりする現象を軽減しました。WebKitや既に全画面の窓は動作が異なります。WebKitでスペースキーが再生操作に効かない場合も改善しました。
-・一時タブの復元や移動、ページのタイトル差で同期が保留される場合を改善しました。保存リンクの並び順や中断した履歴削除も引き継ぎやすくなりました。
-・ハイライトの同期設定を取得できない状態をオフと区別し、保存を確認できないときに再試行できます。端末間の反映を保証するものではありません。
+新機能｜AIによる設定操作
+・Macのロック中にAIが設定を確認・変更できるかを選べます。既定はオフです。オンにしても、あらかじめ許可した範囲に限ります。
+・AIが操作を許可された設定の一覧と、変更後の値を確認できるようになりました。
+MacとCreamyの稼働が必要です。クラウド経由の操作には対応環境、別途の許可、作業ウインドウも必要です。
 
 ビデオ通話で相手がH.264のパケット化モード0だけを受け付ける場合は送信できません。相手が対応していればVP8を使えます。
-FFmpegをLGPL v2.1に基づいて使用しています。対応ソースと再ビルド手順はCreamy-MPL-Source.zipに収録しています。</description><description sparkle:format="plain-text" xml:lang="zh-Hant">Creamy Browser 0.30.0
+FFmpegをLGPL v2.1に基づいて使用しています。対応ソースと再ビルド手順はCreamy-MPL-Source.zipに収録しています。</description><description sparkle:format="plain-text" xml:lang="zh-Hant">Creamy Browser 0.30.1
 
-新功能
-・為網站樣式命名並儲存，即可在同一台 Mac 的同一個設定檔中套用到其他網站。按住即可與原設定比較。不包含自訂 CSS 和隱藏規則。
-・影片網站與分頁列切換快速鍵（預設為 ⌘S）衝突時，可選擇優先交由哪一方處理。私密視窗只在本次工作階段記住選擇。不適用於全螢幕影片或其他按鍵。
-・初次設定時選擇開始或略過，會開啟一次歡迎頁。更新或重新啟動時不會開啟。
+改善｜雲端管理中的裝置顯示
+以往即使開啟同步，若未另行開啟分享，仍可能無法看出哪些 Mac 上有該空間。我們移除了這個容易造成混淆的分享開關。
+即使之前關閉了分享，開啟 iCloud 同步期間，Creamy 也會自動回報 Mac 名稱、是否有共享空間及其同步狀態。關閉同步即可停止回報，但先前的資訊可能仍會保留。您選擇同步的內容不變。
 
-改進
-・網站配色增至六種，可即時調整色相、亮度、飽和度和對比度。點按設定列的空白處也能展開或收合。
-・聊天面板會隨頁面滑動。重新開啟本機 Codex 或 Claude 對話時，會先顯示最近的訊息，再更新歷史紀錄。
-・iCloud 同步會合併傳送變更，減少沒有變更時的查詢。遇到流量限制時會等候再試，變更可能需要一些時間才會顯示。
-・按 Esc 離開 Chromium 網頁全螢幕時，視窗還原期間仍會顯示影片。更新說明會依照 Mac 的偏好語言顯示。
-
-問題修正
-・減少進出 Chromium 網頁全螢幕時原畫面閃現或尺寸跳動的情況。WebKit 和原本已全螢幕的視窗有不同的行為。改善 WebKit 有時無法用空白鍵控制播放的問題。
-・改善暫存分頁還原、移動或網頁標題不同造成同步擱置的情況，以及已儲存連結的排序和中斷後繼續刪除瀏覽紀錄的處理。
-・無法取得螢光筆同步設定時，不再顯示為已關閉。無法確認儲存結果時可重試，仍無法保證跨裝置同步成功。
+新功能｜AI 存取設定
+・您可以選擇是否允許 AI 在 Mac 鎖定時查看或變更設定。預設為關閉。開啟後仍僅限於您原先授權的範圍。
+・AI 現在可以列出您已授權的設定，並在變更後確認設定值。
+Mac 與 Creamy 必須正在運作。透過雲端操作還需要相容的環境、另外授權及工作視窗。
 
 視訊通話對方若只接受 H.264 封包模式 0，將無法傳送影片。若對方支援，可使用 VP8。
-本軟體依 LGPL v2.1 使用 FFmpeg。對應原始碼及重新建置說明收錄於 Creamy-MPL-Source.zip。</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.30.0-preview.1/Creamy-Browser.dmg" length="208941159" type="application/x-apple-diskimage" sparkle:version="3.0.3" sparkle:shortVersionString="0.30.0" sparkle:edSignature="CLRy0tr2PlzoshixkpdOYCouBvOcfk/LpvCQ5OZ0izkMIVeTX5an11hKE7Ccw38DU9pTDs72du4n1zyI3xfcAA=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: bHK5bYhH98sjgliNaYa4VOI2n3lbQjFkqTepw3t/MkHxcOFiOc3FMD1FNLkmrhsjZZo1e+SeEe+jtAgPWlAuCw==
-length: 7370
+本軟體依 LGPL v2.1 使用 FFmpeg。對應原始碼及重新建置說明收錄於 Creamy-MPL-Source.zip。</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.30.1-preview.1/Creamy-Browser.dmg" length="208995988" type="application/x-apple-diskimage" sparkle:version="3.0.101" sparkle:shortVersionString="0.30.1" sparkle:edSignature="e5zAmnt6rQBmPUJcdkqJWAgXW5wRFJqFUEaJOjAul7+NJLYUL3vFerw44uj79oOs4ZL9kCwugDqF5Ykp0ICNDg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: XfwxqoYQRo82JznX0e2/cc6eR+Mh8xMq5kQRI2TPJSF7JalPQN6ChUdjGH5hTQU3QHq4sD5fWK4zapoVN3vnAQ==
+length: 4774
 -->
