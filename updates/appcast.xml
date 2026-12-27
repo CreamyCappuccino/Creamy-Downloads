@@ -1,42 +1,39 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.30.1</title><pubDate>Sat, 26 Dec 2026 04:51:42 +0800</pubDate><description sparkle:format="plain-text" xml:lang="en">Creamy Browser 0.30.1
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.30.2</title><pubDate>Mon, 28 Dec 2026 01:59:29 +0800</pubDate><description sparkle:format="plain-text" xml:lang="en">Creamy Browser 0.30.2
 
-Improvement | Devices in Cloud Management
-Even with sync on, a separate sharing switch could hide which Mac had a Space. We removed that confusing switch.
-While iCloud sync is on, Creamy automatically reports your Mac’s name, whether shared Spaces are present, and their sync status, even if you previously turned sharing off. Turning sync off stops reports. Earlier reports may remain visible. Your choices about which content to sync stay the same.
+New feature | Choose what AI can see on each site
+You can now set separate permissions for reading page text and taking screenshots. By default, Creamy asks every time AI tries to read text and keeps AI screenshots off. Existing automations may now require confirmation or permission.
+Space permissions and other existing access requirements still apply. You can take screenshots and attach them manually as before.
 
-New features | AI access to settings
-• Choose whether AI can read or change settings while your Mac is locked. This is off by default. Turning it on preserves the limits of your existing permissions.
-• AI can now list the settings you have authorized and check their values after a change.
-Your Mac and Creamy must be running. Cloud access also requires a compatible setup, separate permission, and a Work Window.
+Bug fixes
+• On some Chromium pages, repeated errors could cause memory use to keep growing. Creamy now retains less unnecessary data. No settings change is needed, and this fix does not reload or suspend pages.
+• In WebKit, pressing Space alone to play or pause a focused inline video could also trigger a Mac alert sound. We fixed the extra sound.
 
 Video calls cannot send to peers that accept only H.264 packetization mode 0. VP8 can be used when offered.
-Creamy Browser uses FFmpeg under LGPL v2.1. See Creamy-MPL-Source.zip for sources and rebuild instructions.</description><description sparkle:format="plain-text" xml:lang="ja">Creamy Browser 0.30.1
+Creamy Browser uses FFmpeg under LGPL v2.1. See Creamy-MPL-Source.zip for sources and rebuild instructions.</description><description sparkle:format="plain-text" xml:lang="ja">Creamy Browser 0.30.2
 
-改善｜クラウド管理の端末表示
-同期をオンにしても、別の共有スイッチがオフだと、どのMacにスペースがあるか分かりませんでした。分かりにくかったこのスイッチを廃止しました。
-以前オフにしていた場合も、iCloud同期中はMac名、共有スペースの有無と同期状態を自動で報告します。同期をオフにすると報告は止まりますが、以前の情報は残ることがあります。同期する内容の選択は変わりません。
+新機能｜サイトごとにAIへの共有範囲を選択
+AIに本文を読ませるか、画面を撮影させるかを別々に選べます。初期設定では、本文の読み取りは毎回確認し、AIによる撮影はオフです。これまでの自動操作も、確認や許可が必要になる場合があります。
+スペースなどの既存の許可も引き続き必要です。ご自身での撮影や手動添付は変わりません。
 
-新機能｜AIによる設定操作
-・Macのロック中にAIが設定を確認・変更できるかを選べます。既定はオフです。オンにしても、あらかじめ許可した範囲に限ります。
-・AIが操作を許可された設定の一覧と、変更後の値を確認できるようになりました。
-MacとCreamyの稼働が必要です。クラウド経由の操作には対応環境、別途の許可、作業ウインドウも必要です。
+不具合の解消
+・Chromiumで一部のページがエラーを繰り返すと、メモリ消費が増え続けることがありました。不要な情報の保持を抑えました。設定変更は不要で、ページを自動で再読み込みしたり休眠させたりしません。
+・WebKitでページ内の動画にフォーカスし、スペースキーだけで再生・一時停止を切り替えたときに、余分な警告音が鳴ることがある問題を修正しました。
 
 ビデオ通話で相手がH.264のパケット化モード0だけを受け付ける場合は送信できません。相手が対応していればVP8を使えます。
-FFmpegをLGPL v2.1に基づいて使用しています。対応ソースと再ビルド手順はCreamy-MPL-Source.zipに収録しています。</description><description sparkle:format="plain-text" xml:lang="zh-Hant">Creamy Browser 0.30.1
+FFmpegをLGPL v2.1に基づいて使用しています。対応ソースと再ビルド手順はCreamy-MPL-Source.zipに収録しています。</description><description sparkle:format="plain-text" xml:lang="zh-Hant">Creamy Browser 0.30.2
 
-改善｜雲端管理中的裝置顯示
-以往即使開啟同步，若未另行開啟分享，仍可能無法看出哪些 Mac 上有該空間。我們移除了這個容易造成混淆的分享開關。
-即使之前關閉了分享，開啟 iCloud 同步期間，Creamy 也會自動回報 Mac 名稱、是否有共享空間及其同步狀態。關閉同步即可停止回報，但先前的資訊可能仍會保留。您選擇同步的內容不變。
+新功能｜依網站選擇 AI 可存取的內容
+您現在可以分別設定是否允許 AI 讀取網頁文字及擷取畫面。預設會在每次讀取文字前詢問您，AI 截圖功能則預設關閉。原有的自動化操作也可能需要您確認或授權。
+仍須取得空間等原有權限。您自行截圖及手動附加圖片的方式不變。
 
-新功能｜AI 存取設定
-・您可以選擇是否允許 AI 在 Mac 鎖定時查看或變更設定。預設為關閉。開啟後仍僅限於您原先授權的範圍。
-・AI 現在可以列出您已授權的設定，並在變更後確認設定值。
-Mac 與 Creamy 必須正在運作。透過雲端操作還需要相容的環境、另外授權及工作視窗。
+錯誤修正
+・在 Chromium 中，部分網頁反覆發生錯誤時，記憶體用量可能持續增加。現在會減少保留不必要的資料。您無須變更設定，這項修正也不會自動重新載入網頁或讓分頁休眠。
+・在 WebKit 中，焦點位於網頁內嵌影片時，單按空白鍵切換播放與暫停，偶爾會觸發 Mac 警示音。現在已修正這個問題。
 
 視訊通話對方若只接受 H.264 封包模式 0，將無法傳送影片。若對方支援，可使用 VP8。
-本軟體依 LGPL v2.1 使用 FFmpeg。對應原始碼及重新建置說明收錄於 Creamy-MPL-Source.zip。</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.30.1-preview.1/Creamy-Browser.dmg" length="208995988" type="application/x-apple-diskimage" sparkle:version="3.0.101" sparkle:shortVersionString="0.30.1" sparkle:edSignature="e5zAmnt6rQBmPUJcdkqJWAgXW5wRFJqFUEaJOjAul7+NJLYUL3vFerw44uj79oOs4ZL9kCwugDqF5Ykp0ICNDg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: XfwxqoYQRo82JznX0e2/cc6eR+Mh8xMq5kQRI2TPJSF7JalPQN6ChUdjGH5hTQU3QHq4sD5fWK4zapoVN3vnAQ==
-length: 4774
+本軟體依 LGPL v2.1 使用 FFmpeg。對應原始碼及重新建置說明收錄於 Creamy-MPL-Source.zip。</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.30.2-preview.1/Creamy-Browser.dmg" length="209077607" type="application/x-apple-diskimage" sparkle:version="3.0.203" sparkle:shortVersionString="0.30.2" sparkle:edSignature="IcIBjokQA4LHKnYkTp+E7TMddO3j7zHhbTEsKQdS+daPY2EnTyTRmS1MfLRwZrEZbEBWj+dMGpfvwd5+J0KpDw=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: PQl2IUlU9AitYEiCpyQlg1pApAldbhB68ClyW3AIvgNBz54VwCAE5l5RmhJBhgRs+16/Iy4+Lr/BGCiNdvRiBQ==
+length: 4564
 -->
