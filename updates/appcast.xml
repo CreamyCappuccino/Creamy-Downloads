@@ -1,39 +1,57 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.30.2</title><pubDate>Mon, 28 Dec 2026 01:59:29 +0800</pubDate><description sparkle:format="plain-text" xml:lang="en">Creamy Browser 0.30.2
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.30.3</title><pubDate>Mon, 28 Dec 2026 20:17:33 +0800</pubDate><description sparkle:format="plain-text" xml:lang="en">Creamy Browser 0.30.3
 
-New feature | Choose what AI can see on each site
-You can now set separate permissions for reading page text and taking screenshots. By default, Creamy asks every time AI tries to read text and keeps AI screenshots off. Existing automations may now require confirmation or permission.
-Space permissions and other existing access requirements still apply. You can take screenshots and attach them manually as before.
+New features
+• Pulse shows CPU use and trends. Sort by CPU to find background tabs with sustained high usage. Readings refresh about every two seconds while Pulse is open. One core counts as 100%, so totals can exceed 100%. WebKit and other tabs without measurable usage are excluded.
+• Drag the handle on the left of a profile in Settings to reorder the list and the profile switcher. Your selection, tab ownership and custom Space order in Combined stay the same.
 
-Bug fixes
-• On some Chromium pages, repeated errors could cause memory use to keep growing. Creamy now retains less unnecessary data. No settings change is needed, and this fix does not reload or suspend pages.
-• In WebKit, pressing Space alone to play or pause a focused inline video could also trigger a Mac alert sound. We fixed the extra sound.
+Improvements
+• Creamy remembers Single Profile or Combined for each profile on this Mac. It applies your choice when you select a profile or restore a window. Moving between profiles’ Spaces in Combined keeps the list intact.
+• An hourglass marks tabs waiting to close. You still get prompts about unsaved changes.
+• Notes and site names in AI sharing settings wrap and follow your text size. The public build hides some settings that do not apply. Local AI and sharing permissions stay the same.
+
+Fixes
+• In the standard build of 0.30.2, we also observed memory usage rising while CPU usage stayed high on some pages with repeated errors. We improved how Creamy handles certain loops when a page stops responding and how it closes tabs. We’re still investigating the cause.
+• Putting a tab to sleep or reloading it now updates other windows showing the same Space.
+• Opening Pulse in a separate window no longer leaves a blue outline on the button for opening a new tab. The button works as before.
 
 Video calls cannot send to peers that accept only H.264 packetization mode 0. VP8 can be used when offered.
-Creamy Browser uses FFmpeg under LGPL v2.1. See Creamy-MPL-Source.zip for sources and rebuild instructions.</description><description sparkle:format="plain-text" xml:lang="ja">Creamy Browser 0.30.2
+Creamy Browser uses FFmpeg under LGPL v2.1. See Creamy-MPL-Source.zip for sources and rebuild instructions.</description><description sparkle:format="plain-text" xml:lang="ja">Creamy Browser 0.30.3
 
-新機能｜サイトごとにAIへの共有範囲を選択
-AIに本文を読ませるか、画面を撮影させるかを別々に選べます。初期設定では、本文の読み取りは毎回確認し、AIによる撮影はオフです。これまでの自動操作も、確認や許可が必要になる場合があります。
-スペースなどの既存の許可も引き続き必要です。ご自身での撮影や手動添付は変わりません。
+新機能
+・PulseでCPU使用率と推移を確認し、CPU順に並べたり、高負荷が続く背景タブを見つけたりできます。表示中のみ約2秒ごとに更新します。1コアで100%のため、合計は100%を超える場合があります。WebKitなど、測定できないタブは対象外です。
+・設定のプロファイル行の左端をドラッグすると、一覧と切り替えメニューの順序を変えられます。現在の選択、タブの所属、統合表示で手動設定したスペースの順序は変わりません。
+
+改善
+・単一プロファイルと統合表示の選択をこのMacのプロファイルごとに記憶し、プロファイル選択時や窓の復元時に適用します。統合表示内で別のプロファイルのスペースに移っても一覧は維持されます。
+・タブを閉じる処理が完了するまで砂時計を表示します。未保存の変更がある場合の確認は従来どおりです。
+・AIへの共有設定で注記とサイト名が文字サイズに合わせて折り返されます。公開版では一部の設定項目を整理しました。ローカルAIや共有の許可条件は変わりません。
 
 不具合の解消
-・Chromiumで一部のページがエラーを繰り返すと、メモリ消費が増え続けることがありました。不要な情報の保持を抑えました。設定変更は不要で、ページを自動で再読み込みしたり休眠させたりしません。
-・WebKitでページ内の動画にフォーカスし、スペースキーだけで再生・一時停止を切り替えたときに、余分な警告音が鳴ることがある問題を修正しました。
+・通常版0.30.2でも、一部のページでエラーが続き、CPU負荷が高いままメモリ使用量が増える現象を確認しました。応答がない場合の一部の反復処理と、タブを閉じる際の処理を改善しました。原因は調査中です。
+・同じスペースを開く別の窓にタブの休眠や再読み込みが反映されない場合がある問題を修正しました。
+・Pulseを独立した窓で開いた直後に「新しいタブで開く」に残る青い枠を抑えました。ボタンの動作は変わりません。
 
 ビデオ通話で相手がH.264のパケット化モード0だけを受け付ける場合は送信できません。相手が対応していればVP8を使えます。
-FFmpegをLGPL v2.1に基づいて使用しています。対応ソースと再ビルド手順はCreamy-MPL-Source.zipに収録しています。</description><description sparkle:format="plain-text" xml:lang="zh-Hant">Creamy Browser 0.30.2
+FFmpegをLGPL v2.1に基づいて使用しています。対応ソースと再ビルド手順はCreamy-MPL-Source.zipに収録しています。</description><description sparkle:format="plain-text" xml:lang="zh-Hant">Creamy Browser 0.30.3
 
-新功能｜依網站選擇 AI 可存取的內容
-您現在可以分別設定是否允許 AI 讀取網頁文字及擷取畫面。預設會在每次讀取文字前詢問您，AI 截圖功能則預設關閉。原有的自動化操作也可能需要您確認或授權。
-仍須取得空間等原有權限。您自行截圖及手動附加圖片的方式不變。
+新功能
+・Pulse 現在會顯示 CPU 使用率及趨勢。您可以依 CPU 使用率排序，找出持續高負載的背景分頁。只有在顯示 Pulse 時才會約每兩秒更新一次。每個核心以 100% 計算，因此總計可能超過 100%。WebKit 及其他無法測量的分頁不在統計範圍內。
+・在設定中拖曳瀏覽設定檔左側的把手，即可調整清單及切換選單的順序。目前的選取項目、分頁歸屬及「合併檢視」中手動設定的工作區順序都會保留。
+
+改善
+・這台 Mac 會分別記住各瀏覽設定檔選用的「單一設定檔」或「合併檢視」模式，並在選取瀏覽設定檔或還原視窗時套用。在「合併檢視」中切換至另一個瀏覽設定檔的工作區時，清單會保持不變。
+・等待關閉的分頁會顯示沙漏。仍會提示您確認尚未儲存的變更。
+・AI 分享設定中的註解及網站名稱會隨文字大小調整並自動換行。公開版隱藏了部分不適用的設定。本機 AI 和分享權限的條件不變。
 
 錯誤修正
-・在 Chromium 中，部分網頁反覆發生錯誤時，記憶體用量可能持續增加。現在會減少保留不必要的資料。您無須變更設定，這項修正也不會自動重新載入網頁或讓分頁休眠。
-・在 WebKit 中，焦點位於網頁內嵌影片時，單按空白鍵切換播放與暫停，偶爾會觸發 Mac 警示音。現在已修正這個問題。
+・我們在 0.30.2 一般版也觀察到，部分網頁持續發生錯誤時，CPU 負載居高不下，記憶體用量也增加。我們改善了網頁無回應時部分迴圈的處理方式，以及關閉分頁時的處理流程。原因仍在調查中。
+・修正分頁休眠或重新載入時，開啟相同工作區的其他視窗有時未同步顯示變更的問題。
+・修正以獨立視窗開啟 Pulse 後，「在新分頁中開啟」按鈕殘留藍色外框的問題。按鈕功能不變。
 
 視訊通話對方若只接受 H.264 封包模式 0，將無法傳送影片。若對方支援，可使用 VP8。
-本軟體依 LGPL v2.1 使用 FFmpeg。對應原始碼及重新建置說明收錄於 Creamy-MPL-Source.zip。</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.30.2-preview.1/Creamy-Browser.dmg" length="209077607" type="application/x-apple-diskimage" sparkle:version="3.0.203" sparkle:shortVersionString="0.30.2" sparkle:edSignature="IcIBjokQA4LHKnYkTp+E7TMddO3j7zHhbTEsKQdS+daPY2EnTyTRmS1MfLRwZrEZbEBWj+dMGpfvwd5+J0KpDw=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: PQl2IUlU9AitYEiCpyQlg1pApAldbhB68ClyW3AIvgNBz54VwCAE5l5RmhJBhgRs+16/Iy4+Lr/BGCiNdvRiBQ==
-length: 4564
+本軟體依 LGPL v2.1 使用 FFmpeg。對應原始碼及重新建置說明收錄於 Creamy-MPL-Source.zip。</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.30.3-preview.1/Creamy-Browser.dmg" length="209208366" type="application/x-apple-diskimage" sparkle:version="3.0.301" sparkle:shortVersionString="0.30.3" sparkle:edSignature="zrCEoCPRdwruhby39/FOnza0YxFG3sr2ntvQl62C+stxe4TWqtjfKSoWDgBwK05IaEN8tzdaZhXx8q+yagizAg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: OppAgRpX9nRbJhEPkFX3l31g0VBw0oob/gzz85xEx5h0y5ycsSPrMc4jSjWnS70q+TCaTt/E78Mwx0aJnX5xAw==
+length: 6973
 -->
