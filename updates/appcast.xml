@@ -1,57 +1,72 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.30.3</title><pubDate>Mon, 28 Dec 2026 20:17:33 +0800</pubDate><description sparkle:format="plain-text" xml:lang="en">Creamy Browser 0.30.3
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Creamy Browser Updates</title><item><title>Creamy Browser 0.31.0</title><pubDate>Wed, 30 Dec 2026 06:39:24 +0800</pubDate><description sparkle:format="plain-text" xml:lang="en">Creamy Browser 0.31.0
+
+Important change to Automatic Floating Video
+The first time you open Creamy after updating, Automatic Floating Video turns on once, even if you previously turned it off. You can turn it off again in Settings → Media. Creamy remembers that choice and keeps existing site blocks.
 
 New features
-• Pulse shows CPU use and trends. Sort by CPU to find background tabs with sustained high usage. Readings refresh about every two seconds while Pulse is open. One core counts as 100%, so totals can exceed 100%. WebKit and other tabs without measurable usage are excluded.
-• Drag the handle on the left of a profile in Settings to reorder the list and the profile switcher. Your selection, tab ownership and custom Space order in Combined stay the same.
+• In Settings → Icons (default shortcut ⌃⌘S), drag buttons from the palette to dotted areas in the window or click to choose a destination. Save order, size, spacing and labels separately for vertical and horizontal tabs. Private windows keep the standard layout.
+• The first time you switch tab layouts, Creamy copies your arrangement to the other layout if it is unconfigured. You can disable this beforehand or copy selected areas manually later. Copying an empty area clears the destination.
+• Swap sides for vertical tabs and AI Chat (default shortcut ⌃⌘K). With horizontal tabs, only chat moves.
+• Give regular folders colors, symbols or emoji. Hover over a link to see its URL nearby. You can turn this off in the View menu.
+• Settings → Media lets you choose where videos appear, pause playback when you leave a tab and include autoplay videos. By default, only videos you start yourself qualify for automatic display.
 
 Improvements
-• Creamy remembers Single Profile or Combined for each profile on this Mac. It applies your choice when you select a profile or restore a window. Moving between profiles’ Spaces in Combined keeps the list intact.
-• An hourglass marks tabs waiting to close. You still get prompts about unsaved changes.
-• Notes and site names in AI sharing settings wrap and follow your text size. The public build hides some settings that do not apply. Local AI and sharing permissions stay the same.
+• Hover over the active tab or right-click it to float a supported video even when automatic display is off. Return it from the original tab. Some embedded players are unavailable.
+• Switch between playback sources in the same profile from the mini player. Adjust volume or mute audio tabs individually without changing your Mac’s volume.
+• Horizontal tab controls now sit before the unpinned tabs. Profile rows follow your drag, and the page search counter is easier to read.
 
 Fixes
-• In the standard build of 0.30.2, we also observed memory usage rising while CPU usage stayed high on some pages with repeated errors. We improved how Creamy handles certain loops when a page stops responding and how it closes tabs. We’re still investigating the cause.
-• Putting a tab to sleep or reloading it now updates other windows showing the same Space.
-• Opening Pulse in a separate window no longer leaves a blue outline on the button for opening a new tab. The button works as before.
+• Fixed cases where profiles would not reorder, dragging a tab outside a window failed to detach it, or Control-Tab added skipped tabs to recent history.
+• Fixed cases where Chromium did not scroll to a search match, resetting a Space color left Settings gray, or a floating video failed to appear.
 
 Video calls cannot send to peers that accept only H.264 packetization mode 0. VP8 can be used when offered.
-Creamy Browser uses FFmpeg under LGPL v2.1. See Creamy-MPL-Source.zip for sources and rebuild instructions.</description><description sparkle:format="plain-text" xml:lang="ja">Creamy Browser 0.30.3
+Creamy Browser uses FFmpeg under LGPL v2.1. See Creamy-MPL-Source.zip for sources and rebuild instructions.</description><description sparkle:format="plain-text" xml:lang="ja">Creamy Browser 0.31.0
+
+自動小窓の設定について
+更新後の初回起動時に「ビデオを自動でフローティング表示」の全体設定が、以前オフにしていた場合も一度だけオンになります。設定 → メディアでオフに戻せます。その後のオフとサイトごとのブロックは維持されます。
 
 新機能
-・PulseでCPU使用率と推移を確認し、CPU順に並べたり、高負荷が続く背景タブを見つけたりできます。表示中のみ約2秒ごとに更新します。1コアで100%のため、合計は100%を超える場合があります。WebKitなど、測定できないタブは対象外です。
-・設定のプロファイル行の左端をドラッグすると、一覧と切り替えメニューの順序を変えられます。現在の選択、タブの所属、統合表示で手動設定したスペースの順序は変わりません。
+・設定 → アイコン（既定は⌃⌘S）で、パレットから窓の点線枠へボタンをドラッグするか、クリックで配置先を選べます。並び、サイズ、間隔、ラベルを縦タブと横タブで別々に保存します。プライベート窓は標準配置です。
+・初めて縦横を切り替えると、未設定の側に配置をコピーします。事前にオフにすることも、後から場所を選んで手動でコピーすることもできます。空欄をコピーすると相手側も空になります。
+・縦タブとAIチャットの左右を交換できます（既定は⌃⌘K）。横タブではチャットだけが移動します。
+・通常のフォルダに色、記号、絵文字を設定できます。リンクにポインタを重ねると近くにリンク先URLが表示されます。表示メニューでオフにできます。
+・設定 → メディアで動画の自動表示先、タブを離れたときの一時停止、自動再生動画を含めるかなどを選べます。既定は手動で再生した動画が対象です。
 
 改善
-・単一プロファイルと統合表示の選択をこのMacのプロファイルごとに記憶し、プロファイル選択時や窓の復元時に適用します。統合表示内で別のプロファイルのスペースに移っても一覧は維持されます。
-・タブを閉じる処理が完了するまで砂時計を表示します。未保存の変更がある場合の確認は従来どおりです。
-・AIへの共有設定で注記とサイト名が文字サイズに合わせて折り返されます。公開版では一部の設定項目を整理しました。ローカルAIや共有の許可条件は変わりません。
+・対応動画は再生中のタブにポインタを重ねるか右クリックすると、自動表示がオフでも小窓に移せます。元のタブから戻せます。一部の埋め込み動画は対象外です。
+・ミニプレイヤーで同じプロファイルの再生元を切り替え、音声タブごとに音量や消音を調整できます。Macの音量は変わりません。
+・横タブの操作ボタンを未固定タブの先頭にまとめました。プロファイルの並べ替え中は行が操作に追従し、ページ内検索では現在位置と総件数を読みやすくしました。
 
 不具合の解消
-・通常版0.30.2でも、一部のページでエラーが続き、CPU負荷が高いままメモリ使用量が増える現象を確認しました。応答がない場合の一部の反復処理と、タブを閉じる際の処理を改善しました。原因は調査中です。
-・同じスペースを開く別の窓にタブの休眠や再読み込みが反映されない場合がある問題を修正しました。
-・Pulseを独立した窓で開いた直後に「新しいタブで開く」に残る青い枠を抑えました。ボタンの動作は変わりません。
+・プロファイルの順序が変わらない、タブを窓の外に出しても別窓にならない、⌃Tabで通過した候補まで履歴に残る問題を修正しました。
+・Chromiumのページ内検索で画面外の一致箇所へ移動しない、スペース色を標準に戻しても設定が灰色になる、動画の小窓が表示されない場合がある問題を修正しました。
 
 ビデオ通話で相手がH.264のパケット化モード0だけを受け付ける場合は送信できません。相手が対応していればVP8を使えます。
-FFmpegをLGPL v2.1に基づいて使用しています。対応ソースと再ビルド手順はCreamy-MPL-Source.zipに収録しています。</description><description sparkle:format="plain-text" xml:lang="zh-Hant">Creamy Browser 0.30.3
+FFmpegをLGPL v2.1に基づいて使用しています。対応ソースと再ビルド手順はCreamy-MPL-Source.zipに収録しています。</description><description sparkle:format="plain-text" xml:lang="zh-Hant">Creamy Browser 0.31.0
+
+「自動進入子母畫面」設定變更
+更新後第一次開啟 Creamy 時，即使您先前已關閉「自動進入子母畫面」，此全域設定仍會開啟一次。您可以在「設定」→「媒體」再次關閉。之後會保留您的選擇，原有的網站封鎖設定也會保留。
 
 新功能
-・Pulse 現在會顯示 CPU 使用率及趨勢。您可以依 CPU 使用率排序，找出持續高負載的背景分頁。只有在顯示 Pulse 時才會約每兩秒更新一次。每個核心以 100% 計算，因此總計可能超過 100%。WebKit 及其他無法測量的分頁不在統計範圍內。
-・在設定中拖曳瀏覽設定檔左側的把手，即可調整清單及切換選單的順序。目前的選取項目、分頁歸屬及「合併檢視」中手動設定的工作區順序都會保留。
+・在「設定」→「圖示」（預設快捷鍵 ⌃⌘S），您可以將按鈕從面板拖到視窗的虛線框中，也可以按一下選擇位置。垂直和水平分頁會分別儲存順序、大小、間距及標籤。私密視窗維持標準配置。
+・第一次切換分頁配置時，若另一種配置尚未設定，Creamy 會自動複製圖示配置。您也可以事先關閉此功能，或稍後手動複製指定區域。複製空白區域會清空目標區域。
+・您可以對調垂直分頁和 AI 聊天的位置（預設快捷鍵 ⌃⌘K）。使用水平分頁時只會移動聊天面板。
+・一般檔案夾可設定顏色、符號或表情符號。將指標移到連結上，即可在附近看到連結網址。可從「顯示」選單關閉。
+・在「設定」→「媒體」可選擇影片自動顯示的位置、離開分頁時是否暫停，以及是否納入自動播放的影片。預設僅適用於您手動播放的影片。
 
 改善
-・這台 Mac 會分別記住各瀏覽設定檔選用的「單一設定檔」或「合併檢視」模式，並在選取瀏覽設定檔或還原視窗時套用。在「合併檢視」中切換至另一個瀏覽設定檔的工作區時，清單會保持不變。
-・等待關閉的分頁會顯示沙漏。仍會提示您確認尚未儲存的變更。
-・AI 分享設定中的註解及網站名稱會隨文字大小調整並自動換行。公開版隱藏了部分不適用的設定。本機 AI 和分享權限的條件不變。
+・將指標移到正在播放影片的分頁上，或按右鍵，即可讓支援的影片進入子母畫面，並可從原分頁返回。即使關閉自動顯示仍可手動操作。部分嵌入式播放器不支援此功能。
+・迷你播放器可切換同一瀏覽設定檔中的播放來源，並可分別調整音訊分頁的音量或靜音，不影響 Mac 的音量。
+・水平分頁的操作按鈕移到未固定分頁前方。瀏覽設定檔會跟著拖曳移動。頁面搜尋的目前位置和總筆數也更清楚。
 
 錯誤修正
-・我們在 0.30.2 一般版也觀察到，部分網頁持續發生錯誤時，CPU 負載居高不下，記憶體用量也增加。我們改善了網頁無回應時部分迴圈的處理方式，以及關閉分頁時的處理流程。原因仍在調查中。
-・修正分頁休眠或重新載入時，開啟相同工作區的其他視窗有時未同步顯示變更的問題。
-・修正以獨立視窗開啟 Pulse 後，「在新分頁中開啟」按鈕殘留藍色外框的問題。按鈕功能不變。
+・修正瀏覽設定檔有時無法重新排序、將分頁拖出視窗後未開啟獨立視窗，以及 ⌃Tab 將略過的分頁列入最近使用記錄的問題。
+・修正 Chromium 有時未捲動到搜尋結果、工作區顏色重設後設定畫面仍呈灰色，以及子母畫面有時未顯示的問題。
 
 視訊通話對方若只接受 H.264 封包模式 0，將無法傳送影片。若對方支援，可使用 VP8。
-本軟體依 LGPL v2.1 使用 FFmpeg。對應原始碼及重新建置說明收錄於 Creamy-MPL-Source.zip。</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.30.3-preview.1/Creamy-Browser.dmg" length="209208366" type="application/x-apple-diskimage" sparkle:version="3.0.301" sparkle:shortVersionString="0.30.3" sparkle:edSignature="zrCEoCPRdwruhby39/FOnza0YxFG3sr2ntvQl62C+stxe4TWqtjfKSoWDgBwK05IaEN8tzdaZhXx8q+yagizAg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: OppAgRpX9nRbJhEPkFX3l31g0VBw0oob/gzz85xEx5h0y5ycsSPrMc4jSjWnS70q+TCaTt/E78Mwx0aJnX5xAw==
-length: 6973
+本軟體依 LGPL v2.1 使用 FFmpeg。對應原始碼及重新建置說明收錄於 Creamy-MPL-Source.zip。</description><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><enclosure url="https://github.com/CreamyCappuccino/Creamy-Downloads/releases/download/v0.31.0-preview.1/Creamy-Browser.dmg" length="209814130" type="application/x-apple-diskimage" sparkle:version="3.1.1" sparkle:shortVersionString="0.31.0" sparkle:edSignature="kNvEI9aP92HKixDt9fHMPwGJ4+vhwfOIbb3vFZKIMDzUSjPj2ORPAdvzwnPuPTdXGOERkMxTE/PC9NwFgPYQDg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: DqglDxZ+4e+3ag3DR2RXx24gYiG+rUuUmRy5z4GP6/6fPgJDKhb3fWMHjAgAnioHT8LJM19mwGTQVGEDKghyCg==
+length: 8813
 -->
